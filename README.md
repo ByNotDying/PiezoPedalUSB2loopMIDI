@@ -2,6 +2,8 @@
 
 A lightweight, velocity-sensitive piezo drum pedal to MIDI converter for Windows using a USB audio interface (such as a 6.35 mm / 1/4-inch guitar-to-USB input cable). MIDI output is routed through [loopMIDI](https://www.tobias-erichsen.de/software/loopmidi.html).
 
+Designed mainly for use with Paradiddle VR in mind.
+
 Designed for VR drumming and virtual instruments without requiring a dedicated drum module, Arduino, or DAW. Tested with the Yamaha KU100 kick pedal and the PCVR version of [Paradiddle](https://paradiddleapp.com/).
 
 **Current version:** 0.2 · **Language:** C++20 · **Platform:** Windows 10 (x64); Windows 11 is also targeted but has not been separately verified.
