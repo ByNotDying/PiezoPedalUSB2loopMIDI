@@ -74,7 +74,6 @@ The program captures the pedal's analog signal after digitization by the USB aud
    ku100-midi.exe
    ```
 
-Version 0.2 is distributed as source code; no precompiled executable is included in the original package. The executable and console banner retain the original prototype name, `ku100-midi`.
 
 ## Setup with loopMIDI and Paradiddle
 
