@@ -1,5 +1,7 @@
 Designed mainly for use with Paradiddle VR in mind, though it likely has other uses involving MIDI.
 
+[Download ku100-midi.exe](https://github.com/ByNotDying/PiezoPedalUSB2loopMIDI/releases/latest/download/ku100-midi.exe)
+
 Setup a midi channel in loopMIDI (https://www.tobias-erichsen.de/software/loopmidi.html) first, then run the executable and follow the instructions.
 
 # PiezoPedalUSB2loopMIDI
